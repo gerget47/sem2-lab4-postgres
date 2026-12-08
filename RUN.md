@@ -14,11 +14,3 @@ docker compose up -d
 API доступно на `http://localhost:8080`, маршруты описаны в `spec.yaml`
 
 Flyway применяет миграции при запуске, Hibernate проверяет схему
-
-## Тесты
-
-В Linux или WSL с установленными `curl` и `jq`
-
-```bash
-bash .test/run-test.sh
-```
